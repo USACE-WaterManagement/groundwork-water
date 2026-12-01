@@ -21,7 +21,7 @@ assert.equal(
 );
 const entryCss = await readFile(waterEntry, "utf8");
 assert.match(entryCss, /@import\s+"@usace\/groundwork\/dist\/style.css"/);
-assert.doesNotMatch(entryCss, /\.gw-/, "Do not freeze peer styles in the entry");
+assert.doesNotMatch(entryCss, /\.gw:/, "Do not freeze peer styles in the entry");
 const waterCss = await readFile(
   path.join(path.dirname(waterEntry), "groundwork-water.css"),
   "utf8",
@@ -29,7 +29,7 @@ const waterCss = await readFile(
 postcss.parse(waterCss).walkRules((rule) => {
   assert.doesNotMatch(
     rule.selector,
-    /\.gw-/,
+    /\.gw:/,
     "Groundwork Water's generated CSS must not embed Groundwork utilities",
   );
 });
@@ -48,17 +48,17 @@ assert.doesNotMatch(css, /@import\s/, "Consumer build must resolve CSS imports")
 const selectors = new Set();
 postcss.parse(css).walkRules((rule) => selectors.add(rule.selector));
 for (const selector of [
-  ".gww-px-4",
-  ".gww-py-3",
-  ".gww-text-sm",
-  ".gww-text-slate-500",
-  ".gw-sticky",
+  ".gww:px-4",
+  ".gww:py-3",
+  ".gww:text-sm",
+  ".gww:text-slate-500",
+  ".gw:sticky",
 ]) {
   assert.ok(selectors.has(selector), `Missing consumer style: ${selector}`);
 }
 const peerHeaderRules = [];
 postcss.parse(peerCss).walkRules((rule) => {
-  if (rule.selector === ".gw-z-20" || rule.selector === ".gw-z-\\[150\\]") {
+  if (rule.selector === ".gw:z-20" || rule.selector === ".gw:z-\\[150\\]") {
     peerHeaderRules.push(rule.selector);
   }
 });

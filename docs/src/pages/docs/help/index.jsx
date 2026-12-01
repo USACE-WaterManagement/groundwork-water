@@ -7,7 +7,7 @@ export default function HelpPage() {
     <DocsPage>
       <UsaceBox
         title="When should you use one library over another?"
-        className="gw-mt-3 gw-mb-3"
+        className="gw:mt-3 gw:mb-3"
       >
         <div className="p-3">
           <article>
@@ -17,7 +17,7 @@ export default function HelpPage() {
             <br />
             If you are just getting started with Groundwork for the first time we
             suggest you start with the{" "}
-            <a className="gw-underline" href="https://usace.github.io/groundwork">
+            <a className="gw:underline" href="https://usace.github.io/groundwork">
               Groundwork
             </a>{" "}
             documentation.
@@ -91,7 +91,7 @@ export default function HelpPage() {
               className="underline text-blue-500"
               href="https://usace-watermanagement.github.io/groundwork-water/#/docs/hooks/use-cda-catalog"
             >
-              GW-Water Catalog Hook
+              gw:Water Catalog Hook
             </a>{" "}
             <br />
             See the &quot;Data Hooks&quot; tab in the header for examples.{" "}

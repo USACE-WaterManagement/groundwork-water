@@ -25,7 +25,7 @@ This entry loads Groundwork Water styles and the stylesheet from your installed
 import when using both libraries. The existing `/dist/style.css` import also works.
 Import application-specific overrides afterward.
 
-Groundwork CSS alone does not include Groundwork Water's `gww-` styles. If a
+Groundwork CSS alone does not include Groundwork Water's `gww:` styles. If a
 Groundwork Water component has missing spacing, colors, or positioning, check that
 the import above is present. Keep Groundwork within the supported peer dependency
 range. Matching its stylesheet does not make unsupported component APIs compatible.

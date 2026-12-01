@@ -88,14 +88,14 @@ const OutflowCard = () => {
   if (isLoading) return <Skeleton type="card" className="w-1/2 m-auto" />;
   return (
     <>
-      <Card className="gw-w-96">
+      <Card className="gw:w-96">
         <H3>Keystone Lake: Multiple TimeSeries Data</H3>
         {isError &&
           cdaMultiTimeSeries.map((ts, idx) => {
             if (!ts.isError) return null;
             return (
-              <Card key={ts.data?.name + "-error"} className="gw-my-2">
-                <div className="gw-flex gw-flex-col gw-gap-2 gw-w-1/2">
+              <Card key={ts.data?.name + "-error"} className="gw:my-2">
+                <div className="gw:flex gw:flex-col gw:gap-2 gw:w-1/2">
                   <Badge color="red">TimeSeries: {getTsidLabel(idx)}</Badge>
                   <Badge color="red">Error: {ts.error.message} </Badge>
                 </div>
@@ -104,14 +104,14 @@ const OutflowCard = () => {
           })}
         {data.map((ts) => {
           return (
-            <Card key={ts.name} className="gw-my-2">
-              <div className="gw-flex gw-flex-col  gw-gap-2 gw-w-1/2">
+            <Card key={ts.name} className="gw:my-2">
+              <div className="gw:flex gw:flex-col  gw:gap-2 gw:w-1/2">
                 <Badge color="blue">TimeSeries: {ts.name}</Badge>
                 <Badge color="yellow">Begin: {ts.begin.toLocaleString()}</Badge>
                 <Badge color="yellow">End: {ts.end.toLocaleString()}</Badge>
               </div>
               <Table
-                className="gw-w-full"
+                className="gw:w-full"
                 dense
                 overflow={true}
                 grid
@@ -253,14 +253,14 @@ export default function OutflowCardExample() {
         .map((ts) => ts.data);
     if (isLoading) return <Skeleton type="card" className="w-1/2 m-auto" />;
     return (
-        <Card className="gw-w-96">
+        <Card className="gw:w-96">
             <H3>Keystone Lake: Multiple TimeSeries Data</H3>
             {isError &&
             cdaMultiTimeSeries.map((ts, idx) => {
                 if (!ts.isError) return null;
                 return (
-                <Card key={ts.data?.name + "-error"} className="gw-my-2">
-                    <div className="gw-flex gw-flex-col gw-gap-2 gw-w-1/2">
+                <Card key={ts.data?.name + "-error"} className="gw:my-2">
+                    <div className="gw:flex gw:flex-col gw:gap-2 gw:w-1/2">
                     <Badge color="red">TimeSeries: {getTsidLabel(idx)}</Badge>
                     <Badge color="red">Error: {ts.error.message} </Badge>
                     </div>
@@ -269,14 +269,14 @@ export default function OutflowCardExample() {
             })}
             {data.map((ts) => {
                 return (
-                    <Card key={ts.name} className="gw-my-2">
-                    <div className="gw-flex gw-flex-col  gw-gap-2 gw-w-1/2">
+                    <Card key={ts.name} className="gw:my-2">
+                    <div className="gw:flex gw:flex-col  gw:gap-2 gw:w-1/2">
                         <Badge color="blue">TimeSeries: {ts.name}</Badge>
                         <Badge color="yellow">Begin: {ts.begin.toLocaleString()}</Badge>
                         <Badge color="yellow">End: {ts.end.toLocaleString()}</Badge>
                     </div>
                     <Table
-                        className="gw-w-full"
+                        className="gw:w-full"
                         dense
                         overflow={true}
                         grid

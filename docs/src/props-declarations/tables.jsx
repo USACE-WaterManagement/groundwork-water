@@ -52,7 +52,7 @@ const tsTableParams = [
     desc: (
       <>
         The format of the date in the table in any string available here:{" "}
-        <a href="https://day.js.org/docs/en/display/format" className="gw-underline">
+        <a href="https://day.js.org/docs/en/display/format" className="gw:underline">
           Day.js Formatting
         </a>
         .
@@ -160,7 +160,7 @@ const cwmsTableParams = [
     desc: (
       <>
         The format of the date in the table in any string available here:{" "}
-        <a href="https://day.js.org/docs/en/display/format" className="gw-underline">
+        <a href="https://day.js.org/docs/en/display/format" className="gw:underline">
           Day.js Formatting
         </a>
         .<br />

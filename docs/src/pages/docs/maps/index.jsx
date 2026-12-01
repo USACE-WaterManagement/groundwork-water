@@ -44,9 +44,9 @@ export default function Maps() {
 }
 `}
       </Code>
-      <div className="gw-font-bold gw-text-lg gw-pt-6">
+      <div className="gw:font-bold gw:text-lg gw:pt-6">
         CWMSPlot Parameters API -{" "}
-        <Code className="gw-p-2" language={"jsx"}>{`<Maps />`}</Code>
+        <Code className="gw:p-2" language={"jsx"}>{`<Maps />`}</Code>
       </div>
       <PropsTable enableCopy={false} propsList={mapProps} showReq={false} />
     </DocsPage>

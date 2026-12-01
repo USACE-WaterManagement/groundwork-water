@@ -412,7 +412,7 @@ function CWMSDataUpload({
           ) : null}
 
           <div className="gww:min-w-0 gww:overflow-x-auto">
-            <Table dense overflow stickyHeader overflowHeight="gww-max-h-[32rem]">
+            <Table dense overflow stickyHeader overflowHeight="gww:max-h-[32rem]">
               <TableHead>
                 <TableRow>
                   <TableCell>Status</TableCell>

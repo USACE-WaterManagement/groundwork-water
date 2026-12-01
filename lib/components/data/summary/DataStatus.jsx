@@ -116,7 +116,7 @@ function DataStatus({
           bleed
           overflow
           stickyHeader
-          overflowHeight="gww-max-h-[72vh]"
+          overflowHeight="gww:max-h-[72vh]"
         >
           {/* Build list of dates for column headers */}
           <TableHead key="table-header">
