@@ -15,8 +15,8 @@ const requestedUrl = (call) => new URL(fetchMock.mock.calls[call][0]);
 const requestedHeaders = (call) => fetchMock.mock.calls[call][1].headers;
 
 // Tailwind emits this one because it is written here, inside the package.
-const DEFAULT_HEIGHT_CLASS = "gww-max-h-[65vh]";
-const scrollBox = (container) => container.querySelector(".gww-overflow-auto");
+const DEFAULT_HEIGHT_CLASS = "gww:max-h-[65vh]";
+const scrollBox = (container) => container.querySelector(".gww:overflow-auto");
 
 // Note for anyone adding row-content assertions: @tanstack/react-virtual measures the
 // scroll element with offsetWidth/offsetHeight, which jsdom reports as 0, so no rows
@@ -169,7 +169,7 @@ describe("CWMSTable tableOptions", () => {
           overflowHeight: "h-[45vh]",
           bleed: true,
           dense: true,
-          className: "gw-mt-4",
+          className: "gw:mt-4",
           grid: true,
           striped: true,
         }}
@@ -181,7 +181,7 @@ describe("CWMSTable tableOptions", () => {
     // never scanned — so the packaged default class steps aside.
     expect(scrollBox(container).style.maxHeight).toBe("45vh");
     expect(scrollBox(container).classList.contains(DEFAULT_HEIGHT_CLASS)).toBe(false);
-    expect(container.firstChild.className).toContain("gw-mt-4");
+    expect(container.firstChild.className).toContain("gw:mt-4");
   });
 
   it("falls back to the default max height class when omitted", async () => {
@@ -189,10 +189,10 @@ describe("CWMSTable tableOptions", () => {
     await loaded();
 
     expect(scrollBox(container).classList.contains(DEFAULT_HEIGHT_CLASS)).toBe(true);
-    expect(scrollBox(container).className).toContain("gww-w-full");
-    expect(scrollBox(container).className).toContain("gww-max-w-full");
-    expect(container.firstChild.className).toContain("gww-min-w-0");
-    expect(container.firstChild.className).toContain("gww-max-w-full");
+    expect(scrollBox(container).className).toContain("gww:w-full");
+    expect(scrollBox(container).className).toContain("gww:max-w-full");
+    expect(container.firstChild.className).toContain("gww:min-w-0");
+    expect(container.firstChild.className).toContain("gww:max-w-full");
     expect(scrollBox(container).style.maxHeight).toBe("");
   });
 

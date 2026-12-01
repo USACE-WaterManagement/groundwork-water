@@ -28,7 +28,7 @@ export default function Docs() {
       <Text className="mt-4">
         Install the <b>@tanstack/react-query</b> package in your terminal with:
       </Text>
-      <Code className="gw-block gw-p-1 gw-px-2" language="bash">
+      <Code className="gw:block gw:p-1 gw:px-2" language="bash">
         npm install @tanstack/react-query
       </Code>
       <Divider text="React Query Setup" className="my-4" />
@@ -45,7 +45,7 @@ export default function Docs() {
         Import the <b>QueryClient</b> and <b>QueryClientProvider</b> from the
         <code className="font-bold"> @tanstack/react-query</code> package.
       </Text>
-      <Code className="gw-block gw-p-1 gw-px-2 " language="jsx">
+      <Code className="gw:block gw:p-1 gw:px-2 " language="jsx">
         {'import { QueryClient, QueryClientProvider } from "@tanstack/react-query"'}
       </Code>
       <Text>
@@ -64,7 +64,7 @@ export default function Docs() {
           </span>
         }
       />
-      <Code className="gw-block gw-pb-1 gw-px-2" language="jsx">
+      <Code className="gw:block gw:pb-1 gw:px-2" language="jsx">
         {`const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
@@ -77,7 +77,7 @@ export default function Docs() {
         Wrap your application in the <b>QueryClientProvider</b> and pass in the
         <code className="font-bold"> queryClient</code> instance you created above.
       </Text>
-      <Code className="gw-block gw-p-1 gw-px-2" language="jsx">
+      <Code className="gw:block gw:p-1 gw:px-2" language="jsx">
         {`ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <ReduxBundlerProvider store={store}>

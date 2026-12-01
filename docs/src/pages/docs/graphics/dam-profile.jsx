@@ -91,8 +91,8 @@ function DamProfileDocs() {
       </CodeBlock>
       <Divider text="Precision" className="mt-8" />
 
-      <div className="gw-font-bold gw-text-lg gw-pt-6">
-        Component API - <Code className="gw-p-2">{`<CWMSPlot />`}</Code>
+      <div className="gw:font-bold gw:text-lg gw:pt-6">
+        Component API - <Code className="gw:p-2">{`<CWMSPlot />`}</Code>
       </div>
       <PropsTable propsList={chartProps} showReq={false} />
     </DocsPage>

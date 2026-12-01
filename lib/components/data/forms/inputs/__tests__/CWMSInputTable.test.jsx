@@ -293,13 +293,13 @@ describe("CWMSInputTable nearest value loading", () => {
       renderOne({
         cellClassName: (status) => {
           seen.push(status);
-          return status.changed ? "ring-2 ring-amber-400" : "gw-unchanged";
+          return status.changed ? "ring-2 ring-amber-400" : "gw:unchanged";
         },
       });
 
       const input = screen.getByRole("spinbutton");
       const cell = input.closest("td");
-      expect(cell.className).toContain("gw-unchanged");
+      expect(cell.className).toContain("gw:unchanged");
       expect(seen.at(-1)).toMatchObject({
         tsid: COLUMNS[0].tsid,
         offset: 0,

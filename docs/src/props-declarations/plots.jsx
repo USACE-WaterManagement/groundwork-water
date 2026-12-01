@@ -64,7 +64,7 @@ const cwmsPlotProps = [
         properties:{" "}
         <a
           href="https://plotly.com/javascript/reference/layout/"
-          className="gw-underline"
+          className="gw:underline"
         >
           PlotlyJS Layout Reference
         </a>
@@ -148,7 +148,7 @@ const traceDataProps = [
         trace properties:{" "}
         <a
           href="https://plotly.com/javascript/reference/scatter/"
-          className="gw-underline"
+          className="gw:underline"
         >
           PlotlyJS Scatter Trace Reference
         </a>
