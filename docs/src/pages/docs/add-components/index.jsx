@@ -71,6 +71,10 @@ export default function Docs() {
           Make sure to import style.css from Groundwork-Water into your top-level
           component (i.e. App.jsx), then go build stuff with the components!
         </Text>
+        <Text>
+          Please note that Groundwork-Water v6.x is on Tailwind v4.x. This is a breaking
+          change from Tailwind v3.x and will require some updates to use components.
+        </Text>
         <br />
         <Text>
           This single import loads Groundwork Water styles and the styles from your
@@ -84,9 +88,9 @@ export default function Docs() {
           dependency range.
         </Text>
         <Text>
-          This requires Groundwork 4.3.2 or newer within version 4. Applications using
-          Groundwork 3 must upgrade first, or remain on Groundwork Water 4.x. Direct
-          browser or CDN stylesheet links require a bundled CSS file.
+          This requires Groundwork 5.0.1 or newer within GWW version 6. Applications
+          using Groundwork 3 or 4 must upgrade first, or remain on Groundwork Water 5.x.
+          Direct browser or CDN stylesheet links require a bundled CSS file.
         </Text>
       </UsaceBox>
     </DocsPage>
