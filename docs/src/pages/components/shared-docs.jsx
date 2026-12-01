@@ -24,7 +24,7 @@ export const queryOptionsParam = {
       Additional options to configure the TanStack Query useQuery request. See the{" "}
       <a
         href="https://tanstack.com/query/latest/docs/framework/react/reference/useQuery"
-        className="gw-underline"
+        className="gw:underline"
       >
         TanStack Query Docs
       </a>

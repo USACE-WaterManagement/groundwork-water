@@ -39,7 +39,7 @@ const CdaLatestValueCard = ({
   return (
     <Card className={cls} {...props}>
       <div className="gww:flex gww:items-center gww:justify-between">
-        <p className="gww-font-lg gww:truncate gww:text-lg gww:font-medium gww:text-black">
+        <p className="gww:font-lg gww:truncate gww:text-lg gww:font-medium gww:text-black">
           {label ?? tsId}
         </p>
         {isPending ? (
@@ -81,7 +81,7 @@ interface CardTimestampProps {
 
 const CardTimestamp = ({ datetime }: CardTimestampProps) => {
   return (
-    <div className="gww-sm:flex">
+    <div className="gww:sm:flex">
       <p className="gww:flex gww:items-center gww:text-sm gww:text-gray-500">
         <PiClockThin
           className="gww:mr-1.5 gww:h-5 gww:w-5 gww:shrink-0 gww:text-gray-600"

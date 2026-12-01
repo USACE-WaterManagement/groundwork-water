@@ -267,15 +267,15 @@ const CWMSPlotExample = () => {
       </CodeBlock>
       <Divider text="Precision" className="mt-8" />
 
-      <div className="gw-font-bold gw-text-lg gw-pt-6">
-        Component API - <Code className="gw-p-2">{`<CWMSPlot />`}</Code>
+      <div className="gw:font-bold gw:text-lg gw:pt-6">
+        Component API - <Code className="gw:p-2">{`<CWMSPlot />`}</Code>
       </div>
       <PropsTable propsList={cwmsPlotProps} showReq={false} />
       <Badge color="blue" className="mt-2 text-[0.9em]">
         <b>Precision</b> is determined based on the units provided by CDA for each Time
         Series.
       </Badge>
-      <div className="gw-font-bold gw-text-lg gw-pt-6">TraceData</div>
+      <div className="gw:font-bold gw:text-lg gw:pt-6">TraceData</div>
       <PropsTable propsList={traceDataProps} showReq={false} />
     </DocsPage>
   );

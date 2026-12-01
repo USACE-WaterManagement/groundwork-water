@@ -114,10 +114,10 @@ const RecentValuesCard = () => {
   if (isPending) return <Skeleton type="card" className="w-1/2 m-auto" />;
 
   return (
-    <Card className="gw-w-full">
+    <Card className="gw:w-full">
       <H3>Keystone Lake: Most Recent Values</H3>
       {isError && <Badge color="red">Error: {error.message}</Badge>}
-      <Table className="gw-w-full" dense overflow={true} grid striped bleed>
+      <Table className="gw:w-full" dense overflow={true} grid striped bleed>
         <TableHead>
           <TableRow>
             <TableCell>Time Series</TableCell>
@@ -240,10 +240,10 @@ export default function RecentValuesExample() {
   if (isPending) return <Skeleton type="card" className="w-1/2 m-auto" />;
 
   return (
-    <Card className="gw-w-full">
+    <Card className="gw:w-full">
       <H3>Keystone Lake: Most Recent Values</H3>
       {isError && <Badge color="red">Error: {error.message}</Badge>}
-      <Table className="gw-w-full" dense overflow={true} grid striped bleed>
+      <Table className="gw:w-full" dense overflow={true} grid striped bleed>
         <TableHead>
           <TableRow>
             <TableCell>Time Series</TableCell>

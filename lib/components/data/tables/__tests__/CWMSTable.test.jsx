@@ -169,7 +169,7 @@ describe("CWMSTable tableOptions", () => {
           overflowHeight: "h-[45vh]",
           bleed: true,
           dense: true,
-          className: "gw-mt-4",
+          className: "gw:mt-4",
           grid: true,
           striped: true,
         }}
@@ -181,7 +181,7 @@ describe("CWMSTable tableOptions", () => {
     // never scanned — so the packaged default class steps aside.
     expect(scrollBox(container).style.maxHeight).toBe("45vh");
     expect(scrollBox(container).classList.contains(DEFAULT_HEIGHT_CLASS)).toBe(false);
-    expect(container.firstChild.className).toContain("gw-mt-4");
+    expect(container.firstChild.className).toContain("gw:mt-4");
   });
 
   it("falls back to the default max height class when omitted", async () => {
