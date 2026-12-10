@@ -1,5 +1,11 @@
 # @usace-watermanagement/groundwork-water
 
+## 5.1.3
+
+### Patch Changes
+
+- 1270e0f: dependabot security updates and npm audit updates
+
 ## 5.1.2
 
 ### Patch Changes
