@@ -16,7 +16,7 @@ const requestedHeaders = (call) => fetchMock.mock.calls[call][1].headers;
 
 // Tailwind emits this one because it is written here, inside the package.
 const DEFAULT_HEIGHT_CLASS = "gww:max-h-[65vh]";
-const scrollBox = (container) => container.querySelector(".gww:overflow-auto");
+const scrollBox = (container) => container.querySelector(".gww\\:overflow-auto");
 
 // Note for anyone adding row-content assertions: @tanstack/react-virtual measures the
 // scroll element with offsetWidth/offsetHeight, which jsdom reports as 0, so no rows
