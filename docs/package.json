@@ -13,7 +13,7 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-query": "^5.51.23",
-    "@usace-watermanagement/groundwork-water": "^5.1.1",
+    "@usace-watermanagement/groundwork-water": "file:..",
     "@usace/groundwork": "^5.0.1",
     "clsx": "^2.1.0",
     "dayjs": "^1.11.11",
