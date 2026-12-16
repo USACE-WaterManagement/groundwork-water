@@ -34,8 +34,17 @@ export default defineConfig(({ mode }) => {
               find: "@usace-watermanagement/groundwork-water",
               replacement: fileURLToPath(new URL("../lib/index.jsx", import.meta.url)),
             },
+            {
+              find: "@usace-watermanagement/groundwork-water/style.css",
+              replacement: fileURLToPath(new URL("../dist/style.css", import.meta.url)),
+            },
           ]
-        : [],
+        : [
+            {
+              find: "@usace-watermanagement/groundwork-water/style.css",
+              replacement: fileURLToPath(new URL("../dist/style.css", import.meta.url)),
+            },
+          ],
     },
     define: {
       "import.meta.env.PKG_VERSION": JSON.stringify(pkg.version),
