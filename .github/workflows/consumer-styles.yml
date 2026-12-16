@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        groundwork: ["4.3.2", "4"]
+        groundwork: ["5.0.1", "5"]
         react: ["18", "19"]
     steps:
       - uses: actions/checkout@v7

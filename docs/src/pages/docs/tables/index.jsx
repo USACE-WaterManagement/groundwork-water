@@ -114,7 +114,7 @@ function Tables() {
           snapTopOfInterval={true}
           missingString="---"
           sortAscending={false}
-          tableOptions={{ maxHeight: "45vh", className: "gw-mt-4" }}
+          tableOptions={{ maxHeight: "45vh", className: "gw:mt-4" }}
         />
         <Divider text="Use Pre-Fetched Data" className="mt-8" />
         <Text>
@@ -135,7 +135,7 @@ function Tables() {
           timeseriesParams={preloadedTimeseriesParams}
           inputTSValues={preloadedTimeSeries}
           dateFormat="MMM D, YYYY h:mm A"
-          tableOptions={{ maxHeight: "24rem", className: "gw-mt-4" }}
+          tableOptions={{ maxHeight: "24rem", className: "gw:mt-4" }}
         />
         <Code className="mt-4" language="jsx">
           {`const timeseriesParams = [
@@ -249,7 +249,7 @@ default export function Example() {
           snapTopOfInterval={true}
           missingString="---"
           sortAscending={false}
-          tableOptions={{ maxHeight: "65vh", className: "gw-mt-4" }}
+          tableOptions={{ maxHeight: "65vh", className: "gw:mt-4" }}
         />
     );
 } 

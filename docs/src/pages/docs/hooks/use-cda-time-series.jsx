@@ -21,7 +21,7 @@ const OutflowCard = () => {
   if (isError) return <span>TimeSeries error!</span>;
 
   return (
-    <Card className="gw-w-96">
+    <Card className="gw:w-96">
       <H3>Buckhorn Outflow Data</H3>
       <ul>
         <li>Time - Value</li>

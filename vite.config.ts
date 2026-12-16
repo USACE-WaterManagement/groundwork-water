@@ -1,6 +1,5 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import tailwindcss from "tailwindcss";
 import pkg from "./package.json";
 import fs from "node:fs";
 import path from "node:path";
@@ -32,7 +31,7 @@ export default defineConfig(({ mode }) => {
   if (mode === "lib") {
     console.log("Building library");
     return {
-      plugins: [react(), tailwindcss()],
+      plugins: [react()],
       test: {
         environment: "jsdom",
         globals: true,
@@ -85,7 +84,6 @@ export default defineConfig(({ mode }) => {
     return {
       plugins: [
         react(),
-        tailwindcss(),
         removeCssEntrypointPlugin("style-entry.js"),
         {
           name: "consumer-stylesheet-entry",
@@ -126,7 +124,7 @@ export default defineConfig(({ mode }) => {
     console.log("Building Docs App: ", mode);
     const base = mode === "production" ? "/groundwork-water/" : "/";
     return {
-      plugins: [react(), tailwindcss()],
+      plugins: [react()],
       test: {
         environment: "jsdom",
         globals: true,

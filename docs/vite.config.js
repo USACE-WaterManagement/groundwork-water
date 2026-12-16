@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import pkg from "../package.json";
-import tailwindcss from "tailwindcss";
+import tailwindcss from "@tailwindcss/vite";
 import { fileURLToPath, URL } from "node:url";
 
 export default defineConfig(({ mode }) => {
@@ -34,8 +34,17 @@ export default defineConfig(({ mode }) => {
               find: "@usace-watermanagement/groundwork-water",
               replacement: fileURLToPath(new URL("../lib/index.jsx", import.meta.url)),
             },
+            {
+              find: "@usace-watermanagement/groundwork-water/style.css",
+              replacement: fileURLToPath(new URL("../dist/style.css", import.meta.url)),
+            },
           ]
-        : [],
+        : [
+            {
+              find: "@usace-watermanagement/groundwork-water/style.css",
+              replacement: fileURLToPath(new URL("../dist/style.css", import.meta.url)),
+            },
+          ],
     },
     define: {
       "import.meta.env.PKG_VERSION": JSON.stringify(pkg.version),

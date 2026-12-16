@@ -142,11 +142,11 @@ function BasinPieDocs() {
           the consuming application when levelData and tsData are provided. In this
           mode, no office is needed because BasinPie makes no CDA requests.
         </Text>
-        <Text className="gw-font-bold gw-mt-4">
+        <Text className="gw:font-bold gw:mt-4">
           Using data already loaded by the app
         </Text>
         <div
-          className="gw-mx-auto gw-max-w-3xl gw-text-center"
+          className="gw:mx-auto gw:max-w-3xl gw:text-center"
           style={{ display: "flex", flexDirection: "column", alignItems: "center" }}
         >
           <BasinPie
@@ -161,7 +161,7 @@ function BasinPieDocs() {
           <Text>Selected project: {selected}</Text>
         </div>
         <CodeBlock language="jsx">{basinPieExample}</CodeBlock>
-        <Text className="gw-font-bold gw-mt-6">Loading identifiers from CDA</Text>
+        <Text className="gw:font-bold gw:mt-6">Loading identifiers from CDA</Text>
         <Text>
           Provide office, levelIds, and tsids to let BasinPie load missing datasets.
           Level IDs use CDA&apos;s level time-series endpoint; TSIDs use the standard
@@ -174,7 +174,7 @@ function BasinPieDocs() {
           performs the live requests.
         </Text>
         <div
-          className="gw-mx-auto gw-max-w-3xl gw-text-center"
+          className="gw:mx-auto gw:max-w-3xl gw:text-center"
           style={{ display: "flex", flexDirection: "column", alignItems: "center" }}
         >
           <BasinPie
@@ -193,12 +193,12 @@ function BasinPieDocs() {
         <CodeBlock language="jsx">{basinPieFetchExample}</CodeBlock>
       </UsaceBox>
 
-      <Divider text="Generic radial chart" className="gw-mt-8" />
-      <Text className="gw-mb-3">
+      <Divider text="Generic radial chart" className="gw:mt-8" />
+      <Text className="gw:mb-3">
         RadialFillChart accepts normalized data and has no CWMS-specific behavior.
       </Text>
       <div
-        className="gw-mx-auto gw-max-w-3xl"
+        className="gw:mx-auto gw:max-w-3xl"
         style={{ display: "flex", justifyContent: "center" }}
       >
         <RadialFillChart
@@ -208,9 +208,9 @@ function BasinPieDocs() {
         />
       </div>
       <CodeBlock language="jsx">{radialFillChartExample}</CodeBlock>
-      <div className="gw-font-bold gw-text-lg gw-pt-6">
-        Component APIs: <Code className="gw-p-2">{`<BasinPie />`}</Code> and{" "}
-        <Code className="gw-p-2">{`<RadialFillChart />`}</Code>
+      <div className="gw:font-bold gw:text-lg gw:pt-6">
+        Component APIs: <Code className="gw:p-2">{`<BasinPie />`}</Code> and{" "}
+        <Code className="gw:p-2">{`<RadialFillChart />`}</Code>
       </div>
     </DocsPage>
   );
